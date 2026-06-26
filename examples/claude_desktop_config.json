@@ -1,0 +1,16 @@
+{
+  "//": "Add this 'creo' entry to your Claude Desktop config under mcpServers.",
+  "//config_path_macos": "~/Library/Application Support/Claude/claude_desktop_config.json",
+  "//config_path_windows": "%APPDATA%\\Claude\\claude_desktop_config.json",
+  "//note": "Run CREOSON and Creo Parametric on the same machine, or point CREOSON_HOST at the workstation that runs them.",
+  "mcpServers": {
+    "creo": {
+      "command": "uvx",
+      "args": ["--from", "creo-mcp", "creo-mcp"],
+      "env": {
+        "CREOSON_HOST": "localhost",
+        "CREOSON_PORT": "9056"
+      }
+    }
+  }
+}
